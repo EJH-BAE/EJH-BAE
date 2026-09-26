@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=260&section=header&text=Juhan%20Bae&fontAlignY=42&fontColor=ffffff&desc=Software%20|%20Embedded%20Developer&descAlignY=62"/>
+  <img src="https://capsule-render.vercel.app/api?type=blur&height=250&color=gradient&section=header&reversal=false&text=Juhan+Bae&textBg=false&fontSize=63&fontAlign=50&fontAlignY=40&animation=fadeIn&rotate=0&stroke=FFFFFF&strokeWidth=0&desc=Software+and+Embedded+Developer&descSize=21&descAlign=50&descAlignY=60"/>
 </p>
 
 ---
@@ -44,12 +44,8 @@
 ---
 ## Contact
 
-- **Email** : james20144@outlook.com
-- **Github** : [@EJH-BAE](https://github.com/EJH-BAE)
+- **Email** : [james20144@outlook.com](mailto:james20144@outlook.com)
+- **GitHub** : [@EJH-BAE](https://github.com/EJH-BAE)
 
 ---
 
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
-</p>
