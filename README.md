@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=blur&height=250&color=gradient&section=header&reversal=false&text=Juhan+Bae&textBg=false&fontSize=63&fontAlign=50&fontAlignY=40&animation=fadeIn&rotate=0&stroke=FFFFFF&strokeWidth=0&desc=Software+and+Embedded+Developer&descSize=21&descAlign=50&descAlignY=60"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=270&color=gradient&section=header&reversal=true&text=Bae+Juhan&textBg=false&fontColor=FFFFFF&fontSize=65&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&desc=Software+%2F+Embedded+Developer&descSize=20&descAlign=50&descAlignY=68"/>
 </p>
 
 ---
@@ -49,3 +49,6 @@
 
 ---
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&section=footer&reversal=true&textBg=false&fontColor=FFFFFF&fontSize=65&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&descSize=25&descAlign=50&descAlignY=68"/>
+</p>
