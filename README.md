@@ -29,6 +29,8 @@
 ## Competitions
 | Year | Contest Name | Result |
 |:--:|:--|:--|
+| 2026 | International Robot Olympiad Korea Open (Daegu, AI Autonomous Driving) | 🥉 3rd Place |
+| 2026 | International Robot Olympiad Korea Open (Daegu, Mission Challenge ) | 🥉 3rd Place |
 | 2026 | International Robot Olympiad Korea Open (Daejeon, AI Football) | 🥇 1st Place |
 | 2026 | International Robot Olympiad Korea Open (Daejeon, Robot Curling) | 🥉 3rd Place |
 | 2026 | The 2026 Youth IT Symposium (Big Data and AI) | 🏅 4th Place |
