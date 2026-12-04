@@ -2,7 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rounded&height=220&color=0:171923,55:28243a,100:443454&text=Bae%20Juhan&fontColor=F4EDFF&fontSize=58&fontAlignY=43&desc=SOFTWARE%20%20%2F%20%20EMBEDDED%20DEVELOPER&descAlignY=66&descSize=15&animation=fadeIn" width="100%" alt="Bae Juhan — Software and Embedded Developer" />
 
-### Curious by nature. Builder by instinct.
 
 **Robotics · Embedded Systems · AI**
 
