@@ -15,7 +15,14 @@
 
 ## A little about me
 
-I’m **Bae Juhan**, a 13-year-old software developer drawn to the point where code meets the physical world. I enjoy exploring ideas through **robotics, autonomous systems, and AI**—then learning by building and competing.
+```python
+{
+    'name' : 'Bae Juhan',
+    'age' : '12',
+    'best_language' : 'Python',
+    'details' : 'Embedded/Open source'
+}
+```
 
 ## My toolkit
 
@@ -52,6 +59,6 @@ I’m **Bae Juhan**, a 13-year-old software developer drawn to the point where c
 
 <br />
 
-<sub>Made with curiosity, code, and a little Sprite energy.</sub>
+<sub>Made with sleep, code, and a little Sprite can.</sub>
 
 </div>
